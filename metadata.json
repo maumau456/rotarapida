@@ -1,0 +1,6 @@
+{
+  "name": "RotaRápida",
+  "description": "Controle financeiro real de corridas, entregas e freelas com cálculo automático de lucro líquido por hora e por km, metas diárias e relatórios mensais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
